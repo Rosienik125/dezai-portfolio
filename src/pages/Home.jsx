@@ -15,6 +15,9 @@ function Home() {
       <p style={{ color: '#71717a', marginTop: '30px' }}>
         Use the navigation above to explore each day's project.
       </p>
+      <p style={{ color: '#52525b', marginTop: '10px', fontSize: '0.85rem' }}>
+  Built with React, Vite, and React Router.
+ </p> 
     </div>
   )
 }
